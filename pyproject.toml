@@ -1,0 +1,22 @@
+[project]
+name = "job-rag"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.22.0",
+    "chromadb>=1.5.9",
+    "fastembed>=0.10.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pypdf>=7.4.0",
+    "python-docx>=1.2.0",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

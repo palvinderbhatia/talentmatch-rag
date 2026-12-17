@@ -1,0 +1,7293 @@
+{
+ "version": "1.0.0",
+ "onet_version": "31.0",
+ "seed_sha256": "042e810021ac00a9dc797025a8a939e303455f11cc0fe48d1a23ffdcf7d6a1f1",
+ "skills": [
+  {
+   "id": "ab_testing",
+   "name": "A/B Testing",
+   "category": "ml_ai",
+   "aliases": [
+    "ab testing",
+    "a b testing",
+    "split testing",
+    "experimentation",
+    "online experiments"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "statistics"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "agile",
+   "name": "Agile",
+   "category": "practice",
+   "aliases": [
+    "agile methodology",
+    "agile methodologies",
+    "agile development",
+    "sdlc"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "scrum"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "airflow",
+   "name": "Apache Airflow",
+   "category": "data_engineering",
+   "aliases": [
+    "airflow",
+    "cloud composer",
+    "mwaa"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "python",
+    "etl"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1252.00",
+    "15-1299.08",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "android",
+   "name": "Android",
+   "category": "mobile",
+   "aliases": [
+    "android development",
+    "android sdk",
+    "android studio"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "kotlin",
+    "java",
+    "jetpack_compose"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1232.00",
+    "15-1241.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04"
+   ]
+  },
+  {
+   "id": "angular",
+   "name": "Angular",
+   "category": "frontend",
+   "aliases": [
+    "angularjs",
+    "angular.js",
+    "angular 2+"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "typescript"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "ansible",
+   "name": "Ansible",
+   "category": "devops",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "terraform",
+    "chef",
+    "puppet"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "apache_beam",
+   "name": "Apache Beam",
+   "category": "data_engineering",
+   "aliases": [
+    "apache beam",
+    "google dataflow",
+    "dataflow"
+   ],
+   "strict_aliases": [
+    "Beam"
+   ],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "apache_spark",
+   "name": "Apache Spark",
+   "category": "data_engineering",
+   "aliases": [
+    "spark",
+    "spark sql",
+    "spark streaming"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "pyspark",
+    "scala",
+    "databricks",
+    "hadoop"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "api_testing",
+   "name": "API Testing",
+   "category": "testing",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "postman",
+    "rest_assured"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "appium",
+   "name": "Appium",
+   "category": "testing",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "automation_testing"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "argocd",
+   "name": "Argo CD",
+   "category": "devops",
+   "aliases": [
+    "argocd",
+    "argo",
+    "gitops"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "kubernetes"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "aspnet",
+   "name": "ASP.NET",
+   "category": "backend",
+   "aliases": [
+    "asp.net core",
+    "asp.net mvc",
+    "asp.net web api",
+    "asp.net core mvc"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "dotnet",
+    "csharp"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "automation_testing",
+   "name": "Test Automation",
+   "category": "testing",
+   "aliases": [
+    "automation testing",
+    "test automation framework",
+    "automation framework",
+    "qa automation"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "selenium"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "aws",
+   "name": "AWS",
+   "category": "cloud",
+   "aliases": [
+    "amazon web services",
+    "aws cloud"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws_lambda",
+    "s3",
+    "ec2",
+    "azure",
+    "gcp"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "aws_glue",
+   "name": "AWS Glue",
+   "category": "data_engineering",
+   "aliases": [
+    "aws glue",
+    "glue jobs"
+   ],
+   "strict_aliases": [
+    "Glue"
+   ],
+   "related": [
+    "aws",
+    "etl"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "aws_lambda",
+   "name": "AWS Lambda",
+   "category": "cloud",
+   "aliases": [
+    "aws lambda",
+    "lambda functions"
+   ],
+   "strict_aliases": [
+    "Lambda"
+   ],
+   "related": [
+    "aws",
+    "serverless"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "category": "cloud",
+   "aliases": [
+    "azure",
+    "azure cloud",
+    "ms azure"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws",
+    "gcp"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "bash",
+   "name": "Bash",
+   "category": "language",
+   "aliases": [
+    "shell scripting",
+    "shell script",
+    "bash scripting",
+    "unix shell scripting",
+    "shell"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "linux"
+   ],
+   "onet_names": [
+    "KornShell",
+    "UNIX Shell",
+    "DOS shell script"
+   ],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "bigquery",
+   "name": "BigQuery",
+   "category": "data_engineering",
+   "aliases": [
+    "big query",
+    "google bigquery",
+    "gcp bigquery"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "gcp",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "bitbucket",
+   "name": "Bitbucket",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "git"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "blockchain",
+   "name": "Blockchain",
+   "category": "backend",
+   "aliases": [
+    "web3",
+    "ethereum",
+    "smart contracts",
+    "hyperledger"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "solidity"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "bootstrap",
+   "name": "Bootstrap",
+   "category": "frontend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "css"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1254.00",
+    "15-1255.00"
+   ]
+  },
+  {
+   "id": "burp_suite",
+   "name": "Burp Suite",
+   "category": "security",
+   "aliases": [
+    "burp",
+    "burpsuite"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "c",
+   "name": "C",
+   "category": "language",
+   "aliases": [
+    "c language",
+    "c programming",
+    "ansi c",
+    "embedded c"
+   ],
+   "strict_aliases": [
+    "C"
+   ],
+   "related": [
+    "cpp"
+   ],
+   "onet_names": [
+    "American National Standards Institute ANSI C"
+   ],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "cassandra",
+   "name": "Apache Cassandra",
+   "category": "database",
+   "aliases": [
+    "cassandra",
+    "apache cassandra"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "nosql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "celery",
+   "name": "Celery",
+   "category": "backend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "python",
+    "redis"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "chef",
+   "name": "Chef",
+   "category": "devops",
+   "aliases": [
+    "chef infra"
+   ],
+   "strict_aliases": [
+    "Chef"
+   ],
+   "related": [
+    "ansible",
+    "puppet"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "ci_cd",
+   "name": "CI/CD",
+   "category": "devops",
+   "aliases": [
+    "cicd",
+    "ci cd",
+    "continuous integration",
+    "continuous delivery",
+    "continuous deployment",
+    "ci/cd pipelines"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "jenkins",
+    "github_actions"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "clickhouse",
+   "name": "ClickHouse",
+   "category": "database",
+   "aliases": [
+    "click house"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "cloud_security",
+   "name": "Cloud Security",
+   "category": "security",
+   "aliases": [
+    "aws security",
+    "azure security",
+    "cspm"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "cloudformation",
+   "name": "AWS CloudFormation",
+   "category": "cloud",
+   "aliases": [
+    "cloudformation",
+    "cloud formation",
+    "aws cdk"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws",
+    "terraform"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "computer_vision",
+   "name": "Computer Vision",
+   "category": "ml_ai",
+   "aliases": [
+    "image processing",
+    "object detection",
+    "image classification"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "opencv",
+    "deep_learning"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "confluence",
+   "name": "Confluence",
+   "category": "tool",
+   "aliases": [
+    "atlassian confluence"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "jira"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "cpp",
+   "name": "C++",
+   "category": "language",
+   "aliases": [
+    "cpp",
+    "c plus plus",
+    "cplusplus",
+    "stl"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "c"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "cryptography",
+   "name": "Cryptography",
+   "category": "security",
+   "aliases": [
+    "encryption",
+    "pki",
+    "ssl/tls",
+    "tls"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1252.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "csharp",
+   "name": "C#",
+   "category": "language",
+   "aliases": [
+    "c sharp",
+    "csharp"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "dotnet",
+    "aspnet"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "css",
+   "name": "CSS",
+   "category": "frontend",
+   "aliases": [
+    "css3",
+    "cascading style sheets"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "cucumber",
+   "name": "Cucumber",
+   "category": "testing",
+   "aliases": [
+    "bdd",
+    "behavior driven development",
+    "behaviour driven development",
+    "gherkin"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "cypress",
+   "name": "Cypress",
+   "category": "testing",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "automation_testing",
+    "javascript"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "dart",
+   "name": "Dart",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "flutter"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "data_analysis",
+   "name": "Data Analysis",
+   "category": "analytics",
+   "aliases": [
+    "data analytics",
+    "exploratory data analysis",
+    "eda",
+    "business analytics"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1252.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "data_modeling",
+   "name": "Data Modeling",
+   "category": "data_engineering",
+   "aliases": [
+    "data modelling",
+    "dimensional modeling",
+    "dimensional modelling",
+    "star schema"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "data_warehousing",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1242.00",
+    "15-1243.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "data_visualization",
+   "name": "Data Visualization",
+   "category": "analytics",
+   "aliases": [
+    "data visualisation",
+    "dashboards",
+    "dashboarding",
+    "data storytelling"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "tableau",
+    "power_bi"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1221.00"
+   ]
+  },
+  {
+   "id": "data_warehousing",
+   "name": "Data Warehousing",
+   "category": "data_engineering",
+   "aliases": [
+    "data warehouse",
+    "dwh",
+    "data warehousing concepts"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "data_modeling",
+    "etl"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "databricks",
+   "name": "Databricks",
+   "category": "data_engineering",
+   "aliases": [
+    "azure databricks",
+    "databricks lakehouse"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "apache_spark",
+    "delta_lake"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "datadog",
+   "name": "Datadog",
+   "category": "devops",
+   "aliases": [
+    "data dog"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "dataproc",
+   "name": "Google Dataproc",
+   "category": "data_engineering",
+   "aliases": [
+    "dataproc",
+    "gcp dataproc",
+    "cloud dataproc"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "gcp",
+    "apache_spark"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "dbt",
+   "name": "dbt",
+   "category": "data_engineering",
+   "aliases": [
+    "data build tool",
+    "dbt core",
+    "dbt cloud"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "sql",
+    "snowflake",
+    "bigquery"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "deep_learning",
+   "name": "Deep Learning",
+   "category": "ml_ai",
+   "aliases": [
+    "neural networks",
+    "cnn",
+    "rnn",
+    "lstm"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "pytorch",
+    "tensorflow",
+    "machine_learning"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "delta_lake",
+   "name": "Delta Lake",
+   "category": "data_engineering",
+   "aliases": [
+    "delta tables",
+    "apache iceberg",
+    "iceberg",
+    "apache hudi",
+    "lakehouse"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "databricks"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "design_patterns",
+   "name": "Design Patterns",
+   "category": "practice",
+   "aliases": [
+    "solid principles",
+    "gang of four"
+   ],
+   "strict_aliases": [
+    "SOLID"
+   ],
+   "related": [
+    "oop"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "distributed_systems",
+   "name": "Distributed Systems",
+   "category": "practice",
+   "aliases": [
+    "distributed computing"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "system_design"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "django",
+   "name": "Django",
+   "category": "backend",
+   "aliases": [
+    "django rest framework",
+    "drf"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "python",
+    "flask"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "category": "devops",
+   "aliases": [
+    "docker compose",
+    "docker-compose",
+    "containerization",
+    "containers",
+    "dockerfile"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "kubernetes"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "dotnet",
+   "name": ".NET",
+   "category": "backend",
+   "aliases": [
+    ".net",
+    "dotnet",
+    ".net core",
+    ".net framework",
+    ".net 6",
+    "dot net"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "csharp",
+    "aspnet"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "dsa",
+   "name": "Data Structures and Algorithms",
+   "category": "practice",
+   "aliases": [
+    "dsa",
+    "data structures",
+    "algorithms",
+    "data structures and algorithms",
+    "data structures & algorithms",
+    "competitive programming",
+    "leetcode"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "dynamodb",
+   "name": "Amazon DynamoDB",
+   "category": "database",
+   "aliases": [
+    "dynamodb",
+    "dynamo db",
+    "aws dynamodb"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws",
+    "nosql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "ec2",
+   "name": "Amazon EC2",
+   "category": "cloud",
+   "aliases": [
+    "ec2",
+    "aws ec2",
+    "elastic compute cloud"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "elasticsearch",
+   "name": "Elasticsearch",
+   "category": "database",
+   "aliases": [
+    "elastic search"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "elk_stack",
+    "opensearch"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "elixir",
+   "name": "Elixir",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "elk_stack",
+   "name": "ELK Stack",
+   "category": "devops",
+   "aliases": [
+    "elk",
+    "elk stack",
+    "kibana",
+    "logstash",
+    "efk"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "elasticsearch"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "emr",
+   "name": "Amazon EMR",
+   "category": "data_engineering",
+   "aliases": [
+    "aws emr",
+    "elastic mapreduce"
+   ],
+   "strict_aliases": [
+    "EMR"
+   ],
+   "related": [
+    "aws",
+    "apache_spark"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "etl",
+   "name": "ETL",
+   "category": "data_engineering",
+   "aliases": [
+    "elt",
+    "etl pipelines",
+    "etl development",
+    "data pipelines",
+    "data pipeline"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "airflow",
+    "data_warehousing"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1242.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "excel",
+   "name": "Microsoft Excel",
+   "category": "analytics",
+   "aliases": [
+    "excel",
+    "ms excel",
+    "microsoft excel",
+    "advanced excel",
+    "vba",
+    "excel vba",
+    "pivot tables",
+    "vlookup"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "expressjs",
+   "name": "Express.js",
+   "category": "backend",
+   "aliases": [
+    "expressjs"
+   ],
+   "strict_aliases": [
+    "Express"
+   ],
+   "related": [
+    "nodejs"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "fastapi",
+   "name": "FastAPI",
+   "category": "backend",
+   "aliases": [
+    "fast api"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "python"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "feature_engineering",
+   "name": "Feature Engineering",
+   "category": "ml_ai",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "machine_learning"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1254.00",
+    "15-1255.00"
+   ]
+  },
+  {
+   "id": "firebase",
+   "name": "Firebase",
+   "category": "cloud",
+   "aliases": [
+    "firestore",
+    "firebase realtime database"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "flask",
+   "name": "Flask",
+   "category": "backend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "python",
+    "django"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "flink",
+   "name": "Apache Flink",
+   "category": "data_engineering",
+   "aliases": [
+    "flink"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "kafka"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "flutter",
+   "name": "Flutter",
+   "category": "mobile",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "dart"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "gcp",
+   "name": "Google Cloud Platform",
+   "category": "cloud",
+   "aliases": [
+    "gcp",
+    "google cloud",
+    "google cloud platform"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws",
+    "azure",
+    "bigquery"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1254.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.08",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "generative_ai",
+   "name": "Generative AI",
+   "category": "ml_ai",
+   "aliases": [
+    "genai",
+    "gen ai",
+    "gen-ai",
+    "generative artificial intelligence"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "llm",
+    "rag"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "gin",
+   "name": "Gin",
+   "category": "backend",
+   "aliases": [
+    "gin gonic"
+   ],
+   "strict_aliases": [
+    "Gin"
+   ],
+   "related": [
+    "go"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "git",
+   "name": "Git",
+   "category": "tool",
+   "aliases": [
+    "version control",
+    "git version control"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "github",
+    "gitlab"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "git"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "github_actions",
+   "name": "GitHub Actions",
+   "category": "devops",
+   "aliases": [
+    "github action",
+    "gh actions"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "ci_cd",
+    "github"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "gitlab",
+   "name": "GitLab",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "git"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "gitlab_ci",
+   "name": "GitLab CI",
+   "category": "devops",
+   "aliases": [
+    "gitlab ci/cd",
+    "gitlab pipelines"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "ci_cd",
+    "gitlab"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "category": "language",
+   "aliases": [
+    "golang",
+    "go lang"
+   ],
+   "strict_aliases": [
+    "Go",
+    "GO"
+   ],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "google_analytics",
+   "name": "Google Analytics",
+   "category": "analytics",
+   "aliases": [
+    "ga4"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1221.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "gradle",
+   "name": "Gradle",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "java",
+    "maven"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00"
+   ]
+  },
+  {
+   "id": "grafana",
+   "name": "Grafana",
+   "category": "devops",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "prometheus"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "graphql",
+   "name": "GraphQL",
+   "category": "backend",
+   "aliases": [
+    "apollo graphql"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1254.00",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "groovy",
+   "name": "Groovy",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "grpc",
+   "name": "gRPC",
+   "category": "backend",
+   "aliases": [
+    "protobuf",
+    "protocol buffers"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "hadoop",
+   "name": "Apache Hadoop",
+   "category": "data_engineering",
+   "aliases": [
+    "hadoop",
+    "hdfs",
+    "mapreduce",
+    "map reduce",
+    "hadoop ecosystem"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "hive",
+    "apache_spark"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "haskell",
+   "name": "Haskell",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "hbase",
+   "name": "HBase",
+   "category": "database",
+   "aliases": [
+    "apache hbase"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "hadoop"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1243.00",
+    "15-1243.01",
+    "15-1252.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "helm",
+   "name": "Helm",
+   "category": "devops",
+   "aliases": [
+    "helm charts"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "kubernetes"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "hibernate",
+   "name": "Hibernate",
+   "category": "backend",
+   "aliases": [
+    "jpa",
+    "spring data jpa"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "java",
+    "spring_boot"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "hive",
+   "name": "Apache Hive",
+   "category": "data_engineering",
+   "aliases": [
+    "hive",
+    "hiveql",
+    "hive ql"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "hadoop",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "html",
+   "name": "HTML",
+   "category": "frontend",
+   "aliases": [
+    "html5",
+    "hypertext markup language"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "huggingface",
+   "name": "Hugging Face",
+   "category": "ml_ai",
+   "aliases": [
+    "huggingface",
+    "hugging face transformers",
+    "huggingface transformers"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "nlp",
+    "llm",
+    "pytorch"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00"
+   ]
+  },
+  {
+   "id": "iam",
+   "name": "Identity and Access Management",
+   "category": "security",
+   "aliases": [
+    "iam",
+    "identity access management",
+    "okta",
+    "active directory",
+    "sso",
+    "saml"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "oauth"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1244.00",
+    "15-1252.00",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "informatica",
+   "name": "Informatica",
+   "category": "data_engineering",
+   "aliases": [
+    "informatica powercenter",
+    "informatica iics",
+    "iics"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "etl"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1252.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "ios",
+   "name": "iOS",
+   "category": "mobile",
+   "aliases": [
+    "ios development",
+    "xcode",
+    "uikit"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "swift",
+    "swiftui",
+    "objective_c"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1232.00",
+    "15-1241.00",
+    "15-1243.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "istio",
+   "name": "Istio",
+   "category": "devops",
+   "aliases": [
+    "service mesh"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "kubernetes"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "java",
+   "name": "Java",
+   "category": "language",
+   "aliases": [
+    "core java",
+    "java 8",
+    "java 11",
+    "java 17",
+    "j2se"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "spring_boot",
+    "kotlin",
+    "scala"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "javascript",
+   "name": "JavaScript",
+   "category": "language",
+   "aliases": [
+    "js",
+    "java script",
+    "es6",
+    "ecmascript",
+    "vanilla js"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "typescript",
+    "nodejs",
+    "react"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "jenkins",
+   "name": "Jenkins",
+   "category": "devops",
+   "aliases": [
+    "jenkins pipelines",
+    "jenkinsfile"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "ci_cd"
+   ],
+   "onet_names": [
+    "Jenkins CI"
+   ],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "jest",
+   "name": "Jest",
+   "category": "testing",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "javascript",
+    "react"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1254.00"
+   ]
+  },
+  {
+   "id": "jetpack_compose",
+   "name": "Jetpack Compose",
+   "category": "mobile",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "android",
+    "kotlin"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "jira",
+   "name": "Jira",
+   "category": "tool",
+   "aliases": [
+    "atlassian jira"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "confluence",
+    "agile"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "jmeter",
+   "name": "JMeter",
+   "category": "testing",
+   "aliases": [
+    "apache jmeter",
+    "gatling",
+    "locust",
+    "k6"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "performance_testing"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "jquery",
+   "name": "jQuery",
+   "category": "frontend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "junit",
+   "name": "JUnit",
+   "category": "testing",
+   "aliases": [
+    "junit5",
+    "junit 5"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "java",
+    "mockito"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "jupyter",
+   "name": "Jupyter",
+   "category": "tool",
+   "aliases": [
+    "jupyter notebook",
+    "jupyter notebooks",
+    "jupyterlab",
+    "ipython"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1221.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "kafka",
+   "name": "Apache Kafka",
+   "category": "data_engineering",
+   "aliases": [
+    "kafka",
+    "kafka streams",
+    "confluent kafka",
+    "redpanda"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "apache_spark",
+    "flink",
+    "rabbitmq"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "kali_linux",
+   "name": "Kali Linux",
+   "category": "security",
+   "aliases": [
+    "kali"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1212.00",
+    "15-1299.04",
+    "15-1299.06"
+   ]
+  },
+  {
+   "id": "kanban",
+   "name": "Kanban",
+   "category": "practice",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "agile"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "keras",
+   "name": "Keras",
+   "category": "ml_ai",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "tensorflow"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "kinesis",
+   "name": "Amazon Kinesis",
+   "category": "data_engineering",
+   "aliases": [
+    "kinesis",
+    "aws kinesis"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws",
+    "kafka"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.07",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "kotlin",
+   "name": "Kotlin",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "java",
+    "android"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1299.07"
+   ]
+  },
+  {
+   "id": "kubeflow",
+   "name": "Kubeflow",
+   "category": "ml_ai",
+   "aliases": [
+    "kubeflow pipelines"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "mlops",
+    "kubernetes"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "kubernetes",
+   "name": "Kubernetes",
+   "category": "devops",
+   "aliases": [
+    "k8s",
+    "kubectl",
+    "eks",
+    "aks",
+    "gke",
+    "amazon eks"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "docker",
+    "helm",
+    "openshift"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1242.00",
+    "15-1252.00",
+    "15-1254.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "langchain",
+   "name": "LangChain",
+   "category": "ml_ai",
+   "aliases": [
+    "lang chain",
+    "langgraph",
+    "llamaindex",
+    "llama index"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "llm",
+    "rag"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00"
+   ]
+  },
+  {
+   "id": "laravel",
+   "name": "Laravel",
+   "category": "backend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "php"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "lightgbm",
+   "name": "LightGBM",
+   "category": "ml_ai",
+   "aliases": [
+    "light gbm"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "xgboost",
+    "machine_learning"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "linux",
+   "name": "Linux",
+   "category": "os",
+   "aliases": [
+    "linux administration",
+    "ubuntu",
+    "centos",
+    "rhel",
+    "red hat linux",
+    "red hat enterprise linux"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "bash",
+    "unix"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "llm",
+   "name": "Large Language Models",
+   "category": "ml_ai",
+   "aliases": [
+    "llm",
+    "llms",
+    "large language model",
+    "gpt",
+    "fine-tuning llms",
+    "llm fine tuning"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "generative_ai",
+    "rag",
+    "prompt_engineering"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "looker",
+   "name": "Looker",
+   "category": "analytics",
+   "aliases": [
+    "looker studio",
+    "google data studio",
+    "lookml"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [
+    "Google Looker Analytics"
+   ],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "machine_learning",
+   "name": "Machine Learning",
+   "category": "ml_ai",
+   "aliases": [
+    "ml",
+    "ai/ml",
+    "ai ml",
+    "ml algorithms",
+    "predictive modeling",
+    "predictive modelling",
+    "supervised learning",
+    "unsupervised learning"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "deep_learning",
+    "scikit_learn",
+    "statistics"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "manual_testing",
+   "name": "Manual Testing",
+   "category": "testing",
+   "aliases": [
+    "functional testing",
+    "regression testing",
+    "test cases",
+    "test case design",
+    "smoke testing",
+    "uat"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1252.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "mariadb",
+   "name": "MariaDB",
+   "category": "database",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "mysql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1242.00",
+    "15-1243.00"
+   ]
+  },
+  {
+   "id": "material_ui",
+   "name": "Material UI",
+   "category": "frontend",
+   "aliases": [
+    "mui",
+    "material-ui"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "react"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "matlab",
+   "name": "MATLAB",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "matplotlib",
+   "name": "Matplotlib",
+   "category": "analytics",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "python",
+    "seaborn"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "maven",
+   "name": "Maven",
+   "category": "tool",
+   "aliases": [
+    "apache maven"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "java",
+    "gradle"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "metasploit",
+   "name": "Metasploit",
+   "category": "security",
+   "aliases": [
+    "nmap"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1212.00",
+    "15-1299.04",
+    "15-1299.06"
+   ]
+  },
+  {
+   "id": "microservices",
+   "name": "Microservices",
+   "category": "backend",
+   "aliases": [
+    "microservice",
+    "microservices architecture",
+    "microservice architecture"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "docker",
+    "kubernetes",
+    "spring_boot"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1252.00",
+    "15-1254.00",
+    "15-1299.07",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "mlflow",
+   "name": "MLflow",
+   "category": "ml_ai",
+   "aliases": [
+    "ml flow"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "mlops"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "mlops",
+   "name": "MLOps",
+   "category": "ml_ai",
+   "aliases": [
+    "ml ops",
+    "model deployment",
+    "ml pipelines",
+    "model monitoring"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "mlflow",
+    "kubeflow",
+    "docker"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "mocha",
+   "name": "Mocha",
+   "category": "testing",
+   "aliases": [
+    "chai",
+    "mocha chai"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "mockito",
+   "name": "Mockito",
+   "category": "testing",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "junit"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "mongodb",
+   "name": "MongoDB",
+   "category": "database",
+   "aliases": [
+    "mongo",
+    "mongo db"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "nosql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "multithreading",
+   "name": "Multithreading",
+   "category": "practice",
+   "aliases": [
+    "concurrency",
+    "multi-threading",
+    "concurrent programming",
+    "parallel programming"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "mysql",
+   "name": "MySQL",
+   "category": "database",
+   "aliases": [
+    "my sql"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "sql",
+    "postgresql",
+    "mariadb"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "neo4j",
+   "name": "Neo4j",
+   "category": "database",
+   "aliases": [
+    "cypher",
+    "graph database"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "nestjs",
+   "name": "NestJS",
+   "category": "backend",
+   "aliases": [
+    "nest.js"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "nodejs",
+    "typescript"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "network_security",
+   "name": "Network Security",
+   "category": "security",
+   "aliases": [
+    "firewalls",
+    "ids/ips",
+    "firewall management",
+    "palo alto"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "networking",
+   "name": "Computer Networking",
+   "category": "practice",
+   "aliases": [
+    "computer networks",
+    "tcp/ip",
+    "networking fundamentals",
+    "dns",
+    "http"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1244.00"
+   ]
+  },
+  {
+   "id": "new_relic",
+   "name": "New Relic",
+   "category": "devops",
+   "aliases": [
+    "newrelic"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "nextjs",
+   "name": "Next.js",
+   "category": "frontend",
+   "aliases": [
+    "nextjs"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "react"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "nginx",
+   "name": "Nginx",
+   "category": "devops",
+   "aliases": [
+    "nginx server"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "linux"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "nifi",
+   "name": "Apache NiFi",
+   "category": "data_engineering",
+   "aliases": [
+    "nifi"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "nlp",
+   "name": "Natural Language Processing",
+   "category": "ml_ai",
+   "aliases": [
+    "nlp",
+    "text analytics",
+    "text mining"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "spacy",
+    "nltk",
+    "llm",
+    "huggingface"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "nltk",
+   "name": "NLTK",
+   "category": "ml_ai",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "nlp"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "nodejs",
+   "name": "Node.js",
+   "category": "backend",
+   "aliases": [
+    "nodejs",
+    "node js"
+   ],
+   "strict_aliases": [
+    "Node"
+   ],
+   "related": [
+    "expressjs",
+    "nestjs",
+    "javascript"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "nosql",
+   "name": "NoSQL",
+   "category": "database",
+   "aliases": [
+    "no sql",
+    "nosql databases"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "mongodb",
+    "cassandra",
+    "dynamodb"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "numpy",
+   "name": "NumPy",
+   "category": "data_engineering",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "python",
+    "pandas"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "nuxtjs",
+   "name": "Nuxt.js",
+   "category": "frontend",
+   "aliases": [
+    "nuxt"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "vuejs"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "oauth",
+   "name": "OAuth",
+   "category": "security",
+   "aliases": [
+    "oauth2",
+    "oauth 2.0",
+    "openid connect",
+    "oidc",
+    "jwt"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "objective_c",
+   "name": "Objective-C",
+   "category": "language",
+   "aliases": [
+    "objc",
+    "obj-c"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "ios"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1243.01",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.04",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "observability",
+   "name": "Observability",
+   "category": "devops",
+   "aliases": [
+    "monitoring and alerting",
+    "opentelemetry",
+    "distributed tracing"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "prometheus",
+    "grafana"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "oop",
+   "name": "Object-Oriented Programming",
+   "category": "practice",
+   "aliases": [
+    "oops",
+    "oop concepts",
+    "oops concepts",
+    "object oriented programming",
+    "object oriented design",
+    "ood"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "opencv",
+   "name": "OpenCV",
+   "category": "ml_ai",
+   "aliases": [
+    "open cv"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "computer_vision"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "opensearch",
+   "name": "OpenSearch",
+   "category": "database",
+   "aliases": [
+    "open search",
+    "amazon opensearch"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "elasticsearch"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "openshift",
+   "name": "OpenShift",
+   "category": "devops",
+   "aliases": [
+    "red hat openshift"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "kubernetes"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "oracle_db",
+   "name": "Oracle Database",
+   "category": "database",
+   "aliases": [
+    "oracle database",
+    "oracle db",
+    "oracle sql",
+    "oracle rdbms"
+   ],
+   "strict_aliases": [
+    "Oracle"
+   ],
+   "related": [
+    "plsql",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "owasp",
+   "name": "OWASP",
+   "category": "security",
+   "aliases": [
+    "owasp top 10",
+    "appsec",
+    "application security",
+    "sast",
+    "dast"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "pandas",
+   "name": "pandas",
+   "category": "data_engineering",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "python",
+    "numpy"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "penetration_testing",
+   "name": "Penetration Testing",
+   "category": "security",
+   "aliases": [
+    "pentesting",
+    "pen testing",
+    "pentest",
+    "vapt",
+    "ethical hacking",
+    "red teaming"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "burp_suite",
+    "metasploit",
+    "kali_linux"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1212.00",
+    "15-1241.00"
+   ]
+  },
+  {
+   "id": "performance_testing",
+   "name": "Performance Testing",
+   "category": "testing",
+   "aliases": [
+    "load testing",
+    "stress testing"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "jmeter"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1231.00",
+    "15-1252.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "perl",
+   "name": "Perl",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "php",
+   "name": "PHP",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "laravel"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "playwright",
+   "name": "Playwright",
+   "category": "testing",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "automation_testing"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "plotly",
+   "name": "Plotly",
+   "category": "analytics",
+   "aliases": [
+    "plotly dash"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "plsql",
+   "name": "PL/SQL",
+   "category": "language",
+   "aliases": [
+    "plsql"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "oracle_db",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "polars",
+   "name": "Polars",
+   "category": "data_engineering",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "pandas"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "postgresql",
+   "name": "PostgreSQL",
+   "category": "database",
+   "aliases": [
+    "postgres",
+    "postgre sql",
+    "psql"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "sql",
+    "mysql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "category": "testing",
+   "aliases": [
+    "newman"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "api_testing"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "power_bi",
+   "name": "Power BI",
+   "category": "analytics",
+   "aliases": [
+    "powerbi",
+    "ms power bi",
+    "dax"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "tableau",
+    "excel"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1221.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1252.00",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "powershell",
+   "name": "PowerShell",
+   "category": "language",
+   "aliases": [
+    "power shell"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "prd_writing",
+   "name": "PRD Writing",
+   "category": "practice",
+   "aliases": [
+    "prd",
+    "prds",
+    "product requirements",
+    "requirements gathering",
+    "user stories"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "product_analytics",
+   "name": "Product Analytics",
+   "category": "analytics",
+   "aliases": [
+    "mixpanel",
+    "amplitude",
+    "funnel analysis",
+    "cohort analysis"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "ab_testing",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "product_management",
+   "name": "Product Management",
+   "category": "practice",
+   "aliases": [
+    "product manager",
+    "product owner",
+    "product strategy",
+    "product lifecycle"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "product_roadmap"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "product_roadmap",
+   "name": "Product Roadmapping",
+   "category": "practice",
+   "aliases": [
+    "roadmap planning",
+    "roadmapping",
+    "prioritization",
+    "okrs"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "product_management"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "prometheus",
+   "name": "Prometheus",
+   "category": "devops",
+   "aliases": [
+    "promql"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "grafana"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1252.00",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "prompt_engineering",
+   "name": "Prompt Engineering",
+   "category": "ml_ai",
+   "aliases": [
+    "prompting"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "llm"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "puppet",
+   "name": "Puppet",
+   "category": "devops",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "ansible"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "pyspark",
+   "name": "PySpark",
+   "category": "data_engineering",
+   "aliases": [
+    "py spark"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "apache_spark",
+    "python"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1242.00",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "pytest",
+   "name": "pytest",
+   "category": "testing",
+   "aliases": [
+    "py.test"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "python"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "python",
+   "name": "Python",
+   "category": "language",
+   "aliases": [
+    "python3",
+    "python 3"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "django",
+    "flask",
+    "fastapi",
+    "pandas"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "pytorch",
+   "name": "PyTorch",
+   "category": "ml_ai",
+   "aliases": [
+    "py torch"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "deep_learning"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1252.00",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "qlik",
+   "name": "Qlik",
+   "category": "analytics",
+   "aliases": [
+    "qlikview",
+    "qlik sense",
+    "qliksense"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [
+    "Qlik Tech QlikView"
+   ],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "r",
+   "name": "R",
+   "category": "language",
+   "aliases": [
+    "r programming",
+    "r language",
+    "rstudio"
+   ],
+   "strict_aliases": [
+    "R"
+   ],
+   "related": [
+    "statistics"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1221.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "rabbitmq",
+   "name": "RabbitMQ",
+   "category": "backend",
+   "aliases": [
+    "rabbit mq"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "kafka"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1299.07"
+   ]
+  },
+  {
+   "id": "rag",
+   "name": "Retrieval-Augmented Generation",
+   "category": "ml_ai",
+   "aliases": [
+    "rag",
+    "retrieval augmented generation",
+    "rag pipelines"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "llm",
+    "vector_database",
+    "langchain"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "rails",
+   "name": "Ruby on Rails",
+   "category": "backend",
+   "aliases": [
+    "rails",
+    "ror"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "ruby"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "react",
+   "name": "React",
+   "category": "frontend",
+   "aliases": [
+    "reactjs",
+    "react.js",
+    "react hooks"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "redux",
+    "nextjs",
+    "javascript",
+    "typescript"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "react_native",
+   "name": "React Native",
+   "category": "mobile",
+   "aliases": [
+    "react-native"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "react",
+    "javascript"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00"
+   ]
+  },
+  {
+   "id": "recommender_systems",
+   "name": "Recommender Systems",
+   "category": "ml_ai",
+   "aliases": [
+    "recommendation systems",
+    "recommendation engines",
+    "recsys",
+    "collaborative filtering",
+    "learning to rank"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "machine_learning"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "redis",
+   "name": "Redis",
+   "category": "database",
+   "aliases": [
+    "redis cache",
+    "valkey"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1252.00",
+    "15-1254.00",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "redshift",
+   "name": "Amazon Redshift",
+   "category": "data_engineering",
+   "aliases": [
+    "redshift",
+    "aws redshift"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "redux",
+   "name": "Redux",
+   "category": "frontend",
+   "aliases": [
+    "redux toolkit",
+    "rtk"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "react"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "reinforcement_learning",
+   "name": "Reinforcement Learning",
+   "category": "ml_ai",
+   "aliases": [
+    "rl",
+    "deep reinforcement learning"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "rest_api",
+   "name": "REST APIs",
+   "category": "backend",
+   "aliases": [
+    "rest api",
+    "restful",
+    "restful api",
+    "restful apis",
+    "restful services",
+    "rest services",
+    "restful web services"
+   ],
+   "strict_aliases": [
+    "REST"
+   ],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.07",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "rest_assured",
+   "name": "Rest Assured",
+   "category": "testing",
+   "aliases": [
+    "restassured"
+   ],
+   "strict_aliases": [
+    "Rest Assured",
+    "REST Assured",
+    "Rest-Assured",
+    "REST-assured"
+   ],
+   "related": [
+    "api_testing",
+    "java"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "rails"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "category": "language",
+   "aliases": [
+    "rustlang"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "s3",
+   "name": "Amazon S3",
+   "category": "cloud",
+   "aliases": [
+    "s3",
+    "aws s3",
+    "amazon s3",
+    "simple storage service"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "sagemaker",
+   "name": "Amazon SageMaker",
+   "category": "ml_ai",
+   "aliases": [
+    "sagemaker",
+    "aws sagemaker"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws",
+    "mlops"
+   ],
+   "onet_names": [
+    "Amazon Web Services AWS SageMaker"
+   ],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "salesforce",
+   "name": "Salesforce",
+   "category": "backend",
+   "aliases": [
+    "salesforce crm",
+    "sfdc",
+    "apex",
+    "lightning web components",
+    "lwc"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "sap_abap",
+   "name": "SAP ABAP",
+   "category": "backend",
+   "aliases": [
+    "abap",
+    "sap abap",
+    "sap hana",
+    "s/4hana"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "sas",
+   "name": "SAS",
+   "category": "analytics",
+   "aliases": [
+    "sas programming",
+    "base sas"
+   ],
+   "strict_aliases": [
+    "SAS"
+   ],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "sass",
+   "name": "Sass",
+   "category": "frontend",
+   "aliases": [
+    "scss"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "css"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1254.00"
+   ]
+  },
+  {
+   "id": "scala",
+   "name": "Scala",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "java",
+    "apache_spark"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "scikit_learn",
+   "name": "scikit-learn",
+   "category": "ml_ai",
+   "aliases": [
+    "sklearn",
+    "scikit learn",
+    "scikit"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "machine_learning",
+    "python"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "scrum",
+   "name": "Scrum",
+   "category": "practice",
+   "aliases": [
+    "scrum master",
+    "sprint planning"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "agile",
+    "jira"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "seaborn",
+   "name": "Seaborn",
+   "category": "analytics",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "matplotlib"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "security_compliance",
+   "name": "Security Compliance",
+   "category": "security",
+   "aliases": [
+    "iso 27001",
+    "soc 2",
+    "soc2",
+    "pci dss",
+    "gdpr compliance",
+    "grc"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "selenium",
+   "name": "Selenium",
+   "category": "testing",
+   "aliases": [
+    "selenium webdriver",
+    "webdriver"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "automation_testing",
+    "testng"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "serverless",
+   "name": "Serverless",
+   "category": "cloud",
+   "aliases": [
+    "serverless architecture",
+    "serverless framework",
+    "azure functions",
+    "cloud functions"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "aws_lambda"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "servicenow",
+   "name": "ServiceNow",
+   "category": "tool",
+   "aliases": [
+    "service now",
+    "itsm"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1244.00",
+    "15-1252.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "siem",
+   "name": "SIEM",
+   "category": "security",
+   "aliases": [
+    "qradar",
+    "arcsight",
+    "microsoft sentinel"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "splunk",
+    "soc"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1212.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06"
+   ]
+  },
+  {
+   "id": "snowflake",
+   "name": "Snowflake",
+   "category": "data_engineering",
+   "aliases": [
+    "snowflake data warehouse"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "dbt",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1252.00",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "soc",
+   "name": "Security Operations",
+   "category": "security",
+   "aliases": [
+    "security operations center",
+    "soc analyst",
+    "incident response",
+    "threat hunting"
+   ],
+   "strict_aliases": [
+    "SOC"
+   ],
+   "related": [
+    "siem"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "solidity",
+   "name": "Solidity",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "blockchain"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1299.07"
+   ]
+  },
+  {
+   "id": "sonarqube",
+   "name": "SonarQube",
+   "category": "devops",
+   "aliases": [
+    "sonar"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00"
+   ]
+  },
+  {
+   "id": "spacy",
+   "name": "spaCy",
+   "category": "ml_ai",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "nlp"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "splunk",
+   "name": "Splunk",
+   "category": "devops",
+   "aliases": [
+    "splunk enterprise"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "spring",
+   "name": "Spring Framework",
+   "category": "backend",
+   "aliases": [
+    "spring framework",
+    "spring mvc",
+    "spring security",
+    "spring cloud"
+   ],
+   "strict_aliases": [
+    "Spring"
+   ],
+   "related": [
+    "spring_boot",
+    "java"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "spring_boot",
+   "name": "Spring Boot",
+   "category": "backend",
+   "aliases": [
+    "springboot",
+    "spring-boot"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "java",
+    "spring",
+    "hibernate",
+    "microservices"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "sql",
+   "name": "SQL",
+   "category": "language",
+   "aliases": [
+    "structured query language",
+    "sql queries",
+    "advanced sql"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "mysql",
+    "postgresql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "sql_server",
+   "name": "Microsoft SQL Server",
+   "category": "database",
+   "aliases": [
+    "sql server",
+    "mssql",
+    "ms sql",
+    "ms sql server",
+    "ms-sql",
+    "microsoft sql server"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "tsql",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "sqlite",
+   "name": "SQLite",
+   "category": "database",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "sqoop",
+   "name": "Apache Sqoop",
+   "category": "data_engineering",
+   "aliases": [
+    "sqoop"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "hadoop"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "sre",
+   "name": "Site Reliability Engineering",
+   "category": "devops",
+   "aliases": [
+    "sre",
+    "site reliability",
+    "slos",
+    "incident management",
+    "on-call"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "ssis",
+   "name": "SSIS",
+   "category": "data_engineering",
+   "aliases": [
+    "sql server integration services"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "sql_server",
+    "etl"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "stakeholder_management",
+   "name": "Stakeholder Management",
+   "category": "practice",
+   "aliases": [
+    "stakeholder communication",
+    "cross-functional collaboration"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "statistics",
+   "name": "Statistics",
+   "category": "ml_ai",
+   "aliases": [
+    "statistical analysis",
+    "statistical modeling",
+    "statistical modelling",
+    "hypothesis testing",
+    "probability"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "r",
+    "ab_testing"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "svelte",
+   "name": "Svelte",
+   "category": "frontend",
+   "aliases": [
+    "sveltekit"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "swift",
+   "name": "Swift",
+   "category": "language",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "ios",
+    "swiftui"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "swiftui",
+   "name": "SwiftUI",
+   "category": "mobile",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "swift",
+    "ios"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "system_design",
+   "name": "System Design",
+   "category": "practice",
+   "aliases": [
+    "hld",
+    "lld",
+    "high level design",
+    "low level design",
+    "scalable systems",
+    "software architecture"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "distributed_systems",
+    "microservices"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "tableau",
+   "name": "Tableau",
+   "category": "analytics",
+   "aliases": [
+    "tableau desktop"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "power_bi",
+    "data_visualization"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "tailwind_css",
+   "name": "Tailwind CSS",
+   "category": "frontend",
+   "aliases": [
+    "tailwind",
+    "tailwindcss"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "css"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "talend",
+   "name": "Talend",
+   "category": "data_engineering",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "etl"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "tdd",
+   "name": "Test-Driven Development",
+   "category": "practice",
+   "aliases": [
+    "tdd",
+    "test driven development"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "tensorflow",
+   "name": "TensorFlow",
+   "category": "ml_ai",
+   "aliases": [
+    "tensor flow",
+    "tf2",
+    "tensorflow 2"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "keras",
+    "deep_learning"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1252.00",
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "teradata",
+   "name": "Teradata",
+   "category": "data_engineering",
+   "aliases": [
+    "teradata database",
+    "teradata sql"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "terraform",
+   "name": "Terraform",
+   "category": "devops",
+   "aliases": [
+    "hashicorp terraform",
+    "infrastructure as code",
+    "iac",
+    "opentofu"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "ansible",
+    "cloudformation"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1252.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.07",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "testng",
+   "name": "TestNG",
+   "category": "testing",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "selenium",
+    "java"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "time_series",
+   "name": "Time Series Analysis",
+   "category": "ml_ai",
+   "aliases": [
+    "time series",
+    "time series forecasting",
+    "forecasting",
+    "arima",
+    "prophet"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "statistics"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "trino",
+   "name": "Trino",
+   "category": "data_engineering",
+   "aliases": [
+    "presto",
+    "prestodb",
+    "amazon athena",
+    "athena"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "tsql",
+   "name": "T-SQL",
+   "category": "language",
+   "aliases": [
+    "tsql",
+    "transact-sql"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "sql_server",
+    "sql"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "typescript",
+   "name": "TypeScript",
+   "category": "language",
+   "aliases": [
+    "ts"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "javascript",
+    "angular",
+    "react"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.07",
+    "15-1299.08"
+   ]
+  },
+  {
+   "id": "unit_testing",
+   "name": "Unit Testing",
+   "category": "testing",
+   "aliases": [
+    "unit tests"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "tdd"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1252.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "unix",
+   "name": "Unix",
+   "category": "os",
+   "aliases": [
+    "unix/linux"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "linux"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "user_research",
+   "name": "User Research",
+   "category": "practice",
+   "aliases": [
+    "ux research",
+    "user interviews",
+    "usability testing"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "figma"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1252.00",
+    "15-1253.00"
+   ]
+  },
+  {
+   "id": "vector_database",
+   "name": "Vector Databases",
+   "category": "database",
+   "aliases": [
+    "vector database",
+    "vector db",
+    "pinecone",
+    "pgvector",
+    "qdrant",
+    "milvus",
+    "faiss",
+    "chromadb",
+    "weaviate"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "rag",
+    "llm"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1221.00"
+   ]
+  },
+  {
+   "id": "vertex_ai",
+   "name": "Vertex AI",
+   "category": "ml_ai",
+   "aliases": [
+    "vertexai",
+    "google vertex ai"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "gcp",
+    "mlops"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "vite",
+   "name": "Vite",
+   "category": "frontend",
+   "aliases": [
+    "vitejs"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "vuejs",
+   "name": "Vue.js",
+   "category": "frontend",
+   "aliases": [
+    "vue",
+    "vuejs",
+    "vue 3"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "nuxtjs"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1254.00",
+    "15-1255.00"
+   ]
+  },
+  {
+   "id": "vulnerability_assessment",
+   "name": "Vulnerability Assessment",
+   "category": "security",
+   "aliases": [
+    "vulnerability management",
+    "vulnerability scanning",
+    "nessus",
+    "qualys"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "webpack",
+   "name": "Webpack",
+   "category": "frontend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1254.00"
+   ]
+  },
+  {
+   "id": "websockets",
+   "name": "WebSockets",
+   "category": "backend",
+   "aliases": [
+    "websocket",
+    "socket.io"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "wireshark",
+   "name": "Wireshark",
+   "category": "security",
+   "aliases": [
+    "tcpdump",
+    "packet analysis"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "xamarin",
+   "name": "Xamarin",
+   "category": "mobile",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [
+    "csharp"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": []
+  },
+  {
+   "id": "xgboost",
+   "name": "XGBoost",
+   "category": "ml_ai",
+   "aliases": [
+    "catboost",
+    "gradient boosting"
+   ],
+   "strict_aliases": [],
+   "related": [
+    "lightgbm",
+    "machine_learning"
+   ],
+   "onet_names": [],
+   "source": "curated",
+   "hot_technology": false,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-2051.00"
+   ]
+  },
+  {
+   "id": "onet_ajax",
+   "name": "AJAX",
+   "category": "frontend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_alteryx",
+   "name": "Alteryx",
+   "category": "analytics",
+   "aliases": [
+    "Alteryx software"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_apache_tomcat",
+   "name": "Apache Tomcat",
+   "category": "frontend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_apple_macos",
+   "name": "Apple macOS",
+   "category": "os",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "onet_asp",
+   "name": "ASP",
+   "category": "frontend",
+   "aliases": [
+    "Microsoft Active Server Pages ASP"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.04",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_eclipse_ide",
+   "name": "Eclipse IDE",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_ibm_db2",
+   "name": "IBM DB2",
+   "category": "database",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1299.05",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_ibm_spss_statistics",
+   "name": "IBM SPSS Statistics",
+   "category": "analytics",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1221.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_ibm_websphere_mq",
+   "name": "IBM WebSphere MQ",
+   "category": "cloud",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1241.00",
+    "15-1252.00",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "onet_j2ee",
+   "name": "J2EE",
+   "category": "tool",
+   "aliases": [
+    "Oracle Java 2 Platform Enterprise Edition J2EE"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1221.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.04",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "onet_json",
+   "name": "JSON",
+   "category": "frontend",
+   "aliases": [
+    "JavaScript Object Notation JSON"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_microsoft_access",
+   "name": "Microsoft Access",
+   "category": "database",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.01",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_microsoft_power_automate",
+   "name": "Microsoft Power Automate",
+   "category": "backend",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_microsoft_power_platform",
+   "name": "Microsoft Power Platform",
+   "category": "backend",
+   "aliases": [
+    "Microsoft Power Platform software"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1252.00",
+    "15-1299.08",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_microsoft_visual_basic",
+   "name": "Microsoft Visual Basic",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_microsoft_visual_studio",
+   "name": "Microsoft Visual Studio",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_microsoft_windows",
+   "name": "Microsoft Windows",
+   "category": "os",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1212.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09"
+   ]
+  },
+  {
+   "id": "onet_microsoft_windows_server",
+   "name": "Microsoft Windows Server",
+   "category": "os",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1231.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1241.01",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1299.05",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_oracle_cloud",
+   "name": "Oracle Cloud",
+   "category": "cloud",
+   "aliases": [
+    "Oracle Cloud software"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1252.00",
+    "15-1299.08",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_oracle_sql_developer",
+   "name": "Oracle SQL Developer",
+   "category": "tool",
+   "aliases": [],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": false,
+   "onet_occupations": [
+    "15-1211.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1252.00",
+    "15-2051.01"
+   ]
+  },
+  {
+   "id": "onet_xml",
+   "name": "XML",
+   "category": "backend",
+   "aliases": [
+    "Extensible markup language XML"
+   ],
+   "strict_aliases": [],
+   "related": [],
+   "onet_names": [],
+   "source": "onet",
+   "hot_technology": true,
+   "in_demand": true,
+   "onet_occupations": [
+    "11-3021.00",
+    "15-1211.00",
+    "15-1212.00",
+    "15-1221.00",
+    "15-1232.00",
+    "15-1241.00",
+    "15-1242.00",
+    "15-1243.00",
+    "15-1243.01",
+    "15-1244.00",
+    "15-1251.00",
+    "15-1252.00",
+    "15-1253.00",
+    "15-1254.00",
+    "15-1255.00",
+    "15-1255.01",
+    "15-1299.01",
+    "15-1299.06",
+    "15-1299.08",
+    "15-1299.09",
+    "15-2051.01"
+   ]
+  }
+ ]
+}

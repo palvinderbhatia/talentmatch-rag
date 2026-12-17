@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.vectordb/
+data/processed/
+dist/
+.streamlit/secrets.toml

@@ -1,0 +1,35 @@
+Sample Candidate
+sample.candidate@example.com | Bengaluru
+Data Scientist
+
+Summary
+Data Scientist with 5 years of experience building and shipping production systems. Comfortable owning features end to end.
+
+Skills
+ipython, Machine Learning, python 3
+
+Professional Experience
+Data Scientist | Oraova Systems | 2024-04 - present
+- Designed customer segmentation using unsupervised learning and jupyterlab, reducing manual effort by 41%.
+- Maintained churn prediction models using Natural Language Processing, cutting costs by 58%.
+
+Data Scientist | Nimonic AI | 2023-08 - 2024-04
+- Developed customer segmentation, with 57% test coverage.
+- Improved credit risk scorecards, with 20% test coverage.
+
+Data Scientist | Arvivo Networks | 2023-02 - 2023-08
+- Implemented a demand prediction model.
+
+Data Scientist | Taviq Technologies | 2021-12 - 2023-02
+- Automated customer segmentation, improving conversion by 47%.
+- Owned a demand prediction model.
+
+Qualifications
+B.E. in Electronics And Communication, Satpura Institute of Engineering & Technology (2021)
+
+Personal Details
+Total Experience: 5 Years 0 Months
+Current CTC: 6.5 LPA
+Expected CTC: 7.3 LPA
+Notice Period: 90 days
+Preferred Location: Bengaluru

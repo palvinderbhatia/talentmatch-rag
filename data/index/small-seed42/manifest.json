@@ -1,0 +1,6 @@
+{
+  "count": 15751,
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "chunker_version": "1",
+  "dataset": "small-seed42"
+}

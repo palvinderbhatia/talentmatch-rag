@@ -1,0 +1,7 @@
+[browser]
+# Don't send usage statistics to Streamlit.
+gatherUsageStats = false
+
+[server]
+# Resumes are small; refuse anything bigger than 5 MB.
+maxUploadSize = 5

@@ -1,0 +1,35 @@
+Sample Candidate
+sample.candidate@example.com | Noida
+DevOps Engineer
+
+Professional Summary
+Results-driven devops engineer focused on clean, reliable delivery.
+
+Work Experience
+DevOps Engineer | Cyrara Technologies | 02/2026 - Till Date
+- Improved environment provisioning using Postman and Oracle Database, cutting costs by 46%.
+- Delivered release automation using prometheus and Data Structures and Algorithms.
+- Implemented deployment rollback tooling using Kubernetes.
+
+DevOps Engineer | Vedaonic Technologies | 08/2025 - 02/2026
+- Automated deployment rollback tooling using Python, reducing manual effort by 17%.
+- Maintained production cluster operations.
+
+DevOps Engineer | Zenora Labs | 02/2024 - 08/2025
+- Owned release automation, reducing manual effort by 31%.
+
+DevOps Engineer | Qoresh Networks | 06/2022 - 02/2024
+- Developed deployment rollback tooling, improving conversion by 45%.
+
+Technical Skills
+Linux, git, Postman, Docker, Oracle Database, k8s, Python, Data Structures and Algorithms, Jupyter, mysql
+
+Education
+M.S. in Information Technology, Malabar Institute of Technology (2021)
+
+Additional Information
+Total Experience: 4 Years 6 Months
+Current CTC: 10.5 LPA
+Expected CTC: 14.7 LPA
+Notice Period: 30 days
+Preferred Location: Noida

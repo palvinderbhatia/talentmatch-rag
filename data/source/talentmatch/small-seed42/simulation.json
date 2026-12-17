@@ -1,0 +1,99 @@
+{
+  "counts": {
+    "impression": 359020,
+    "click": 23299,
+    "apply": 7795,
+    "save": 1225,
+    "dismiss": 708,
+    "profile_view": 6067,
+    "reject": 4869,
+    "shortlist": 1574,
+    "interview": 587,
+    "offer": 258,
+    "hire": 218
+  },
+  "by_arm": {
+    "role_match_v0": {
+      "requests": 28675,
+      "impression": 286750,
+      "click": 20009,
+      "apply": 6873
+    },
+    "random": {
+      "requests": 3491,
+      "impression": 34910,
+      "click": 1185,
+      "apply": 279
+    },
+    "popularity": {
+      "requests": 3736,
+      "impression": 37360,
+      "click": 2105,
+      "apply": 643
+    }
+  },
+  "clicks_by_position": [
+    8135,
+    3987,
+    2700,
+    2057,
+    1597,
+    1307,
+    1168,
+    945,
+    846,
+    557
+  ],
+  "impressions_by_position": [
+    35902,
+    35902,
+    35902,
+    35902,
+    35902,
+    35902,
+    35902,
+    35902,
+    35902,
+    35902
+  ],
+  "filled_jobs": 120,
+  "elapsed_s": 4.0,
+  "config": {
+    "days": 30,
+    "feed_size": 10,
+    "position_eta": 1.0,
+    "click_shift": -1.2,
+    "irrational_click_rate": 0.01,
+    "apply_cost": 1.5,
+    "save_rate": 0.08,
+    "dismiss_rate": 0.04,
+    "review_rate": 0.85,
+    "review_delay_days": 2.0,
+    "interview_delay_days": 4.0,
+    "offer_shift": 0.5,
+    "accept_shift": 1.0,
+    "arms": [
+      [
+        "role_match_v0",
+        0.8
+      ],
+      [
+        "random",
+        0.1
+      ],
+      [
+        "popularity",
+        0.1
+      ]
+    ]
+  },
+  "n_applications": 7795,
+  "status_counts": {
+    "rejected": 4869,
+    "hired": 218,
+    "applied": 1644,
+    "shortlisted": 954,
+    "withdrawn": 40,
+    "interview": 70
+  }
+}

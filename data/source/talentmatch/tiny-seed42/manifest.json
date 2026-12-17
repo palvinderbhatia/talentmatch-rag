@@ -1,0 +1,55 @@
+{
+  "generator": "talentmatch.datagen",
+  "package_version": "0.1.0",
+  "config": {
+    "seed": 42,
+    "n_companies": 20,
+    "n_jobs": 150,
+    "n_candidates": 600,
+    "as_of": "2026-12-01T00:00:00+00:00"
+  },
+  "inputs": {
+    "priors_sha256": "cb1149694d8d8d671e3157d3e1681c00904d9623440ebd49778fb1965b761e9c",
+    "taxonomy_sha256": "f858d3ae8f07b9b4f2567e691b02779b6712e78ab2a882eec14c70acc9f7338d",
+    "taxonomy_version": "1.0.0"
+  },
+  "files": {
+    "public/companies.parquet": {
+      "rows": 20,
+      "sha256": "a78686f034fd116ba729e99074261cd43cb87785cd4fb961bbb25fb1c6f11562"
+    },
+    "public/recruiters.parquet": {
+      "rows": 57,
+      "sha256": "880273e50d94ab8534c08699bd2d92d7eb6438474b4baa5f78d5b1dcbdd9d83f"
+    },
+    "public/jobs.parquet": {
+      "rows": 150,
+      "sha256": "a6450a539fef15cbb608baf79296e64a56b641a69267d1734c794b41809eba32"
+    },
+    "public/candidates.parquet": {
+      "rows": 600,
+      "sha256": "9f4d902a24a43d9f8e793994abcc11d728b8e47a38e69d9d90216e28a787f359"
+    },
+    "pii/candidate_pii.parquet": {
+      "rows": 600,
+      "sha256": "edcbcd95e29f80dee1feb5eb4813a8d92062a2adbd038e5f2573b5cbf87f68cb"
+    },
+    "oracle/company_latent.parquet": {
+      "rows": 20,
+      "sha256": "fb5eb56c8ac34902444966356cdbf3a4736cf9503264e865a2c4e6f335bfa054"
+    },
+    "oracle/job_latent.parquet": {
+      "rows": 150,
+      "sha256": "e760413917f228faad991994e580f298a6fb825f018cc8bbc27ae0adef558541"
+    },
+    "oracle/candidate_latent.parquet": {
+      "rows": 600,
+      "sha256": "1d9798626d78a8f968d5a2f1379e6f27c40859e3820d26eea87ab4df798e77c7"
+    }
+  },
+  "access": {
+    "public": "features, models, serving",
+    "pii": "never a model feature (NFR-S3)",
+    "oracle": "behaviour simulator and offline evaluation only"
+  }
+}

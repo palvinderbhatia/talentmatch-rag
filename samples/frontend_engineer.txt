@@ -1,0 +1,35 @@
+Sample Candidate
+sample.candidate@example.com | Bengaluru
+Frontend Engineer
+
+OBJECTIVE
+Frontend Engineer with 5 years of experience building and shipping production systems. Comfortable owning features end to end.
+
+PROFESSIONAL EXPERIENCE
+Frontend Engineer | Vedaonic Technologies | May'25 - present
+- Developed the checkout flow using JavaScript and git, reducing latency by 14%.
+- Worked on a reusable component library using Node.js and Redux, cutting costs by 51%.
+- Developed a customer-facing web dashboard using postgres, improving conversion by 53%.
+
+Frontend Engineer | Cyrix Digital | Nov'22 - May'25
+- Built the checkout flow using PowerShell, cutting costs by 58%.
+- Automated a reusable component library using SQL, serving 56K+ daily users.
+
+Associate Frontend Engineer | Avyix Networks | Dec'21 - Nov'22
+- Improved the checkout flow, serving 59K+ daily users.
+
+TECHNICAL SKILLS
+CSS, JavaScript, PowerShell, git version control, php, Next.js, Node, SQL, Postman, PostgreSQL
+
+ACADEMIC QUALIFICATIONS
+MBA in Information Technology, Shivalik Institute of Technology (2020)
+
+PERSONAL DETAILS
+Total Experience: 5 Years 0 Months
+Current CTC: 15.8 LPA
+Expected CTC: 15.2 LPA
+Notice Period: 30 days
+Preferred Location: Bengaluru
+
+LEARNING
+Exploring Python through online courses.

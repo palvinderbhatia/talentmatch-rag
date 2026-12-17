@@ -1,0 +1,44 @@
+{
+  "job_000006": {
+    "note": "Recruiter rewrote the post: longer sections, two more required skills, pay disclosed, now hybrid.",
+    "fields": {
+      "required_skills": [
+        {"skill_id": "linux", "min_years": null},
+        {"skill_id": "aws", "min_years": 5},
+        {"skill_id": "terraform", "min_years": null},
+        {"skill_id": "kubernetes", "min_years": null},
+        {"skill_id": "bash", "min_years": null},
+        {"skill_id": "helm", "min_years": null},
+        {"skill_id": "prometheus", "min_years": null}
+      ],
+      "nice_to_have_skills": [{"skill_id": "docker", "min_years": null}],
+      "min_ctc_lpa": 45,
+      "max_ctc_lpa": 65,
+      "work_mode": "hybrid",
+      "max_notice_period": 90
+    },
+    "description": "## About Cyrara Labs\nCyrara Labs is a global company with 5001+ employees and a large engineering centre in India, building digital banking and insurance platforms. Our India teams own core products end to end, from design to running them in production.\n\n## About the role\nWe are looking for a Lead Cloud Engineer to build and lead the team that runs our cloud platform. You will manage a team of 6 engineers, set technical direction, and stay hands-on in design reviews and hard production problems. This role is hybrid: three days a week in our Bengaluru or Noida office.\n\n## What you'll do\n- Own the design, build and day-to-day running of our cloud platform on AWS, used by more than 40 product teams.\n- Define how infrastructure is written, reviewed and released with Terraform, and keep every environment reproducible from code.\n- Run our Kubernetes clusters: upgrades, capacity planning, isolation between teams and safe rollout of platform changes.\n- Package shared platform services with Helm so product teams can deploy them the same way in every environment.\n- Build alerting and service health views with Prometheus, and agree reliability targets with product teams.\n- Lead the response when production breaks, run blameless reviews afterwards, and make sure the follow-up work gets done.\n- Hire, coach and grow your team, and hold regular one-to-ones and career conversations.\n- Work with the risk and audit teams so the platform meets banking regulations without slowing teams down.\n\n## What we're looking for\n- 10.5-15 years of experience in cloud infrastructure, including at least 3 years leading a team.\n- 5+ years of hands-on experience with AWS at scale, including account structure, access control and cost management.\n- Deep production experience running Kubernetes clusters and writing Helm charts.\n- Strong experience writing reusable Terraform modules and reviewing other people's changes.\n- Comfort on Linux servers and in Bash: you can debug a machine by hand when the tools fail.\n- Experience setting up Prometheus alerting for large systems.\n- Clear written and spoken communication, and the patience to explain decisions to people outside engineering.\n\n## Nice to have\n- Experience building container images with Docker and keeping them small and safe.\n- Experience in banking or insurance.\n\n## Perks and benefits\n- CTC: 45-65 LPA, plus a yearly performance bonus.\n- Health insurance for you, your spouse, children and parents.\n- A yearly learning budget for courses, books and conferences.\n\n## Work details\n- Location: Bengaluru or Noida. Hybrid, 3 days a week in the office.\n- Notice period: we can wait up to 90 days for the right person."
+  },
+  "job_000018": {
+    "note": "Rewritten as plain paragraphs (no headings); TypeScript now required, React a plus; fully remote, pay disclosed, shorter notice.",
+    "fields": {
+      "required_skills": [
+        {"skill_id": "git", "min_years": null},
+        {"skill_id": "redux", "min_years": null},
+        {"skill_id": "javascript", "min_years": null},
+        {"skill_id": "typescript", "min_years": 1}
+      ],
+      "nice_to_have_skills": [{"skill_id": "react", "min_years": null}],
+      "work_mode": "remote",
+      "locations": [],
+      "min_ctc_lpa": 8,
+      "max_ctc_lpa": 14,
+      "max_notice_period": 15
+    },
+    "description": "Kaiova Technologies is a Series B startup building cloud software for small businesses. We are a team of 30, and every engineer has real ownership of what they build.\n\nAs a Frontend Engineer on our Web team, you will build the screens that thousands of small businesses use every day to send invoices, track payments and manage their customers. You will turn designs into clean, reusable components, manage application state with Redux, and move our older JavaScript code to TypeScript one module at a time. You will own page speed for the parts of the product you build, and make sure they work well on slow networks and low-end laptops. You will review your teammates' changes, learn from their reviews of yours, and use Git with small, well-described commits so changes are easy to follow. You will also work closely with our designer and two backend engineers, and talk to customers once a month to see how they use what you built.\n\nWe are looking for someone with 1-3.5 years of experience in front-end development, solid JavaScript, at least a year of TypeScript, and real experience managing state with Redux. Experience with React is a plus.\n\nThis is a fully remote role, open to people anywhere in India. CTC: 8-14 LPA. We prefer people who can join within 15 days. Benefits include health insurance for your family, flexible working hours and a home office setup allowance."
+  },
+  "job_000001": {
+    "note": "Position filled: closed. Nothing else changes.",
+    "fields": {"status": "closed"}
+  }
+}

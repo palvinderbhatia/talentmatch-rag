@@ -1,0 +1,32 @@
+Sample Candidate
+sample.candidate@example.com | Noida
+Backend Engineer
+
+About Me
+Backend Engineer with 5.5+ years of experience building and shipping production systems. Comfortable owning features end to end.
+
+Professional Experience
+Backend Engineer | Solix Analytics | 04/2025 - Present
+- Implemented a notification platform using System Design, reducing latency by 42%.
+- Developed an order management system using microservice architecture, serving 32K+ daily users.
+- Built payment processing services using pytest, cutting costs by 40%.
+
+Backend Engineer | Tavalis Cloud | 03/2024 - 04/2025
+- Owned an order management system using Apache Kafka, reducing manual effort by 53%.
+
+Backend Engineer | Dhiyn Analytics | 06/2021 - 03/2024
+- Implemented an order management system, reducing latency by 58%.
+- Built payment processing services, improving conversion by 57%.
+
+Tech Stack
+restful web services, javascript, Microservices, System Design, competitive programming, py.test, Bash
+
+Academic Qualifications
+B.E. in Computer Science, Kaveri Institute of Technology (2021)
+
+Additional Information
+Total Experience: 5 Years 6 Months
+Current CTC: 5.3 LPA
+Expected CTC: 7.6 LPA
+Notice Period: 30 days
+Preferred Location: Noida, Bengaluru
